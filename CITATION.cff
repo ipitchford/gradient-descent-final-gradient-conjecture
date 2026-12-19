@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using these metadata."
+type: software
+title: "The Taylor–Hendrickx–Glineur final-gradient conjecture for gradient descent on smooth convex functions"
+abstract: "Unrefereed research candidate. Taylor, Hendrickx and Glineur conjectured in 2017 the exact worst case of the final gradient of gradient descent with constant step h/L on L-smooth convex functions: after N steps, ‖∇f(x_N)‖ ≤ LR·max{1/(Nh+1), |1−h|^N} with R = ‖x_0 − x_*‖, and equality can occur. The bound was known at the single switch step where the two branches meet (Zhao; Chikhi), which settles the optimal constant step. This release proves it for every N ≥ 1 and every h ∈ (0,2). Even N follows from two known exact rates by restarting halfway. For odd N a rescaling lemma reduces every step to a narrow band just above the switch step; there Zhao's interval-mode certificate is deformed by one curvature parameter fixed by a scalar tie equation, and its weights are proved positive in closed form with exact polynomial sign certificates for all odd N ≥ 73 (no branch-and-bound) and in rigorous ball arithmetic for N ≤ 71. A consequence: the step h = 2 − ln(2N+1)/N guarantees ‖∇f(x_N)‖ ≤ LR/(2N+1−ln(2N+1)), about half the bound for h = 1. Scope: the strongly convex case, other methods and schedules, and inexact gradients are not covered. Assurance: computer-assisted proof; AI-assisted; internally checked, including adversarial AI review; not peer reviewed; not formalised in a proof assistant. A verification bundle reruns every computational step from source, with negative controls."
+authors:
+  - name: "Anonymous"
+version: "0.1.0-candidate"
+date-released: "2026-12-19"
+doi: "10.5281/zenodo.25430945"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25430945"
+    description: "This version"
+  - type: doi
+    value: "10.5281/zenodo.25430944"
+    description: "All versions (concept DOI)"
+repository-code: "https://github.com/ipitchford/gradient-descent-final-gradient-conjecture"
+url: "https://evidencepress.org/releases/gradient-descent-final-gradient-conjecture/"
+license:
+  - CC0-1.0
+  - MIT
+keywords:
+  - "gradient descent"
+  - "exact worst-case rate"
+  - "performance estimation"
+  - "final gradient"
+  - "constant stepsize"
+  - "computer-assisted proof"
+  - "interval arithmetic"
+  - "Bernstein certificates"
+preferred-citation:
+  type: article
+  title: "The Taylor–Hendrickx–Glineur final-gradient conjecture for gradient descent on smooth convex functions"
+  authors:
+    - name: "Anonymous"
+  year: 2026
+  doi: "10.5281/zenodo.25430945"
+  publisher:
+    name: "Zenodo"
+  notes: "Version 0.1.0-candidate; unrefereed"

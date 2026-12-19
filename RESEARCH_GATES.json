@@ -1,0 +1,168 @@
+{
+ "schemaVersion": "1.0",
+ "provenance": "Compiled 19 December 2026 for 0.1.0-candidate from the review record (REVIEW.md), SOURCES.md and Section 11 of the paper. It records scrutiny performed, not historical priority; a negative search is not proof of novelty.",
+ "contributionMap": [
+  {
+   "claim": "Theorem 1.1: for every N >= 1, h in (0,2), convex L-smooth f and start x_0, ||grad f(x_N)|| <= L R max{1/(1+Nh), |1-h|^N}; attained",
+   "unit": "statement",
+   "paperLocation": "Section 1, Theorem 1.1; Sections 3 to 8; Appendix A",
+   "searches": [
+    {
+     "date": "2026-12-19",
+     "corpus": "arXiv abstract pages and full texts of 2609.11784 (Zhao) and 2609.13765 (Chikhi); arXiv 2412.04427 (Kim), 2406.17506v2 (Rotaru, Glineur, Patrinos), 2410.16249 (Grimmer, Shu, Wang); Taylor, Hendrickx and Glineur (2017), Section 4.1.3; Crossref and DataCite records of every cited work; the Evidence Press catalogue (feed.json); Semantic Scholar citation lists of Zhao and Chikhi",
+     "query": "exact worst-case final gradient of constant-step gradient descent on smooth convex functions; Taylor-Hendrickx-Glineur Conjecture 3; s-composability; optimal constant step for the gradient-norm criterion; even-N restart combining an objective-gap rate with a gradient-from-gap rate"
+    }
+   ],
+   "closestPriorWork": "Zhao (arXiv:2609.11784): exact certificate at the switch step h = hbar_N; Chikhi (arXiv:2609.13765): the bound at hbar_N, the optimal constant step, its value and uniqueness, described by Chikhi as not resolving the full worst-case curve; the conjecture and numerical worst-case functions are Taylor, Hendrickx and Glineur (2017)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "the full curve (every step other than hbar_N) was not found proved; switch-step results credited; no priority claim"
+  },
+  {
+   "claim": "Proposition 3.1: the even-N case by restarting halfway from the exact rates of Kim and of Rotaru, Glineur and Patrinos",
+   "unit": "statement",
+   "paperLocation": "Section 3",
+   "searches": [
+    {
+     "date": "2026-12-19",
+     "corpus": "arXiv abstract pages and full texts of 2609.11784 (Zhao) and 2609.13765 (Chikhi); arXiv 2412.04427 (Kim), 2406.17506v2 (Rotaru, Glineur, Patrinos), 2410.16249 (Grimmer, Shu, Wang); Taylor, Hendrickx and Glineur (2017), Section 4.1.3; Crossref and DataCite records of every cited work; the Evidence Press catalogue (feed.json); Semantic Scholar citation lists of Zhao and Chikhi",
+     "query": "exact worst-case final gradient of constant-step gradient descent on smooth convex functions; Taylor-Hendrickx-Glineur Conjecture 3; s-composability; optimal constant step for the gradient-norm criterion; even-N restart combining an objective-gap rate with a gradient-from-gap rate"
+    }
+   ],
+   "closestPriorWork": "Kim (2024) Thm 1.3; Rotaru, Glineur and Patrinos (2024) Thm 2.2; the composition idea of Grimmer, Shu and Wang (2024)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "elementary consequence of cited theorems; described in the paper as not found stated, not as new"
+  },
+  {
+   "claim": "Lemma 5.1 (rescaling) and the kappa-deformed interval-mode certificate fixed by a tie equation (Sections 5 and 6)",
+   "unit": "method",
+   "paperLocation": "Sections 5 and 6",
+   "searches": [
+    {
+     "date": "2026-12-19",
+     "corpus": "arXiv abstract pages and full texts of 2609.11784 (Zhao) and 2609.13765 (Chikhi); arXiv 2412.04427 (Kim), 2406.17506v2 (Rotaru, Glineur, Patrinos), 2410.16249 (Grimmer, Shu, Wang); Taylor, Hendrickx and Glineur (2017), Section 4.1.3; Crossref and DataCite records of every cited work; the Evidence Press catalogue (feed.json); Semantic Scholar citation lists of Zhao and Chikhi",
+     "query": "exact worst-case final gradient of constant-step gradient descent on smooth convex functions; Taylor-Hendrickx-Glineur Conjecture 3; s-composability; optimal constant step for the gradient-norm criterion; even-N restart combining an objective-gap rate with a gradient-from-gap rate"
+    }
+   ],
+   "closestPriorWork": "Zhao (2026) interval modes at kappa = 0; performance estimation (Drori and Teboulle 2014; Taylor, Hendrickx and Glineur 2017)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "extends Zhao's construction; credited"
+  },
+  {
+   "claim": "Corollary 9.1: the step 2 - ln(2N+1)/N guarantees L R/(2N+1-ln(2N+1))",
+   "unit": "statement",
+   "paperLocation": "Section 9",
+   "searches": [
+    {
+     "date": "2026-12-19",
+     "corpus": "arXiv abstract pages and full texts of 2609.11784 (Zhao) and 2609.13765 (Chikhi); arXiv 2412.04427 (Kim), 2406.17506v2 (Rotaru, Glineur, Patrinos), 2410.16249 (Grimmer, Shu, Wang); Taylor, Hendrickx and Glineur (2017), Section 4.1.3; Crossref and DataCite records of every cited work; the Evidence Press catalogue (feed.json); Semantic Scholar citation lists of Zhao and Chikhi",
+     "query": "exact worst-case final gradient of constant-step gradient descent on smooth convex functions; Taylor-Hendrickx-Glineur Conjecture 3; s-composability; optimal constant step for the gradient-norm criterion; even-N restart combining an objective-gap rate with a gradient-from-gap rate"
+    }
+   ],
+   "closestPriorWork": "Chikhi (2026): the optimal step hbar_N and its value; the corollary also follows from Zhao's certificate with Lemma 5.1, as the paper states",
+   "verdict": "partially-known-cited",
+   "verdictNote": "a simple explicit step near the known optimum"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "A. B. Taylor, J. M. Hendrickx and F. Glineur, Smooth strongly convex interpolation and exact worst-case performance of first-order methods, Math. Program. 161 (2017)",
+   "usedFor": "the conjecture and its limit as m -> 0",
+   "readWhat": "Section 4.1.3, Conjecture 3 (arXiv v6)",
+   "evidenceLocator": "https://doi.org/10.1007/s10107-016-1009-3",
+   "date": "2026-12-19"
+  },
+  {
+   "citation": "J.-Z. Zhao, Constant steps are s-composable: an exact interpolation certificate for gradient descent, arXiv:2609.11784",
+   "usedFor": "interval-mode certificate deformed here; cross-check only",
+   "readWhat": "Theorem 3.3 and the interval-mode construction",
+   "evidenceLocator": "https://doi.org/10.48550/arXiv.2609.11784",
+   "date": "2026-12-19"
+  },
+  {
+   "citation": "S. R. Chikhi, Last-iterate performance of gradient descent and relaxed proximal point via s-composability, arXiv:2609.13765",
+   "usedFor": "bound at hbar_N, optimal step, attainment (Lemma 1), s-composability inequality",
+   "readWhat": "abstract, main theorem, Lemma 1",
+   "evidenceLocator": "https://doi.org/10.48550/arXiv.2609.13765",
+   "date": "2026-12-19"
+  },
+  {
+   "citation": "J. Kim, A proof of the exact convergence rate of gradient descent, arXiv:2412.04427",
+   "usedFor": "objective-gap rate in the restart",
+   "readWhat": "Theorem 1.3",
+   "evidenceLocator": "https://doi.org/10.48550/arXiv.2412.04427",
+   "date": "2026-12-19"
+  },
+  {
+   "citation": "T. Rotaru, F. Glineur and P. Patrinos, Exact worst-case convergence rates of gradient descent, arXiv:2406.17506v2",
+   "usedFor": "gradient-from-gap rate in the restart",
+   "readWhat": "Theorem 2.2",
+   "evidenceLocator": "https://doi.org/10.48550/arXiv.2406.17506",
+   "date": "2026-12-19"
+  },
+  {
+   "citation": "F. Johansson, Arb: efficient arbitrary-precision midpoint-radius interval arithmetic, IEEE Trans. Comput. 66 (2017)",
+   "usedFor": "inclusion principle behind the ball-arithmetic certificates",
+   "readWhat": "the midpoint-radius model and its enclosure guarantee",
+   "evidenceLocator": "https://doi.org/10.1109/TC.2017.2690633",
+   "date": "2026-12-19"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "The strongly convex form of Conjecture 3 (mu > 0) is not addressed",
+   "closingQuestion": "Does the deformed certificate extend to mu > 0, where the Huber branch changes?",
+   "triedOrSearched": "even N follows from the strongly convex rates by the same restart; odd N not attempted",
+   "estimatedCost": "research problem",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "needs a new tie equation and closed forms",
+   "whyNotClosedNow": "stated in Sections 1 and 11"
+  },
+  {
+   "limitation": "Not peer reviewed; not formalised in a proof assistant; checks were internal and AI-assisted",
+   "closingQuestion": "Can a specialist referee, or a proof assistant, confirm the argument?",
+   "triedOrSearched": "adversarial AI review in several rounds; referee-style AI-assisted review; independent Arb cross-check of the Bernstein certificates",
+   "estimatedCost": "weeks of specialist reading; a formalisation project",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "needs external refereeing or a formalisation effort",
+   "whyNotClosedNow": "outside this release"
+  },
+  {
+   "limitation": "Generated closed forms are too long to print in the paper",
+   "closingQuestion": "Can Proposition 8.10 and Theorem 8.5 be derived by hand?",
+   "triedOrSearched": "every generated object is regenerated from source and hash-checked by the bundle",
+   "estimatedCost": "days of work",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "a readability improvement, not a correctness gap",
+   "whyNotClosedNow": "stated in Section 11"
+  },
+  {
+   "limitation": "Other criteria, methods and schedules, and inexact gradients are not covered",
+   "closingQuestion": "Does the method transfer to them?",
+   "triedOrSearched": "none beyond the outline in Section 11",
+   "estimatedCost": "research problem",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "separate questions",
+   "whyNotClosedNow": "stated in Section 11"
+  }
+ ],
+ "extensionScout": {
+  "by": "research lead, with the AI-assisted reviews",
+  "date": "2026-12-19",
+  "proposals": [
+   "replace the branch-and-bound for large N by closed forms",
+   "give the best constant step and a simple explicit step",
+   "cross-check the Bernstein certificates without the Bernstein routine",
+   "state open questions and the reusable method"
+  ],
+  "actions": [
+   "Section 8 (no branch-and-bound for N >= 73)",
+   "Section 9, Table 3, Corollary 9.1",
+   "xcheck_arb.py (bundle steps D3, D4)",
+   "Section 11"
+  ]
+ }
+}

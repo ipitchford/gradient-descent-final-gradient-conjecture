@@ -1,0 +1,104 @@
+{
+ "schema": "evidence-press-claims/1",
+ "title": "The Taylor–Hendrickx–Glineur final-gradient conjecture for gradient descent on smooth convex functions",
+ "version": "0.1.0-candidate",
+ "date": "2026-12-19",
+ "author": "Anonymous",
+ "doi": "10.5281/zenodo.25430945",
+ "assurance": "Computer-assisted proof; AI-assisted; internally checked; not peer reviewed; not formalised in a proof assistant.",
+ "claims": [
+  {
+   "id": "main",
+   "label": "Theorem 1.1",
+   "status": "proved (computer-assisted)",
+   "statement": "For every N >= 1, every h in (0,2), every convex L-smooth f with minimiser x_* and every x_0: ||grad f(x_N)|| <= L R max{1/(1+N h), |1-h|^N}, R = ||x_0 - x_*||, for gradient descent x_{k+1} = x_k - (h/L) grad f(x_k). The bound is attained for every N and h.",
+   "latex": "\\|\\nabla f(x_N)\\|\\le LR\\max\\{1/(1+Nh),|1-h|^N\\}",
+   "evidence": [
+    "manuscript.pdf Sections 3-8, Appendix A",
+    "thg3-verify/verify.sh full"
+   ]
+  },
+  {
+   "id": "even",
+   "label": "Proposition 3.1",
+   "status": "proved (by hand)",
+   "statement": "Theorem 1.1 for every even N, by restarting halfway from Kim (2024) Thm 1.3 and Rotaru-Glineur-Patrinos (2024) Thm 2.2.",
+   "evidence": [
+    "manuscript.pdf Section 3"
+   ]
+  },
+  {
+   "id": "quad-upper",
+   "label": "Proposition 3.2",
+   "status": "proved (by hand)",
+   "statement": "Theorem 1.1 for odd N and h >= hbar_{N+1}.",
+   "evidence": [
+    "manuscript.pdf Section 3"
+   ]
+  },
+  {
+   "id": "huber-from-band",
+   "label": "Corollary 5.3",
+   "status": "proved (by hand)",
+   "statement": "For odd N, the trajectory inequality (T) on the band (hbar_N, hbar_{N+1}] implies Theorem 1.1 for all h <= hbar_{N+1}, by reduction, rescaling and continuity.",
+   "evidence": [
+    "manuscript.pdf Sections 4-5",
+    "thg3-verify/glue/glue_check.py (exact for N <= 6, regression test)"
+   ]
+  },
+  {
+   "id": "band-small",
+   "label": "Theorem 5.5, odd N <= 71",
+   "status": "proved (computer)",
+   "statement": "(T) on the band for every odd N <= 71.",
+   "evidence": [
+    "manuscript.pdf Section 7",
+    "thg3-verify/kzhao/kz_cert.py (Arb ball arithmetic, 36 runs; verify.sh full)"
+   ]
+  },
+  {
+   "id": "band-large",
+   "label": "Theorem 5.5, odd N >= 73",
+   "status": "proved (computer-assisted)",
+   "statement": "(T) on the band for every odd N >= 73: all 2N-1 weights of the deformed certificate are positive at the tie.",
+   "evidence": [
+    "manuscript.pdf Section 8 and Appendix A",
+    "thg3-verify verify.sh quick (steps A, B, W, D)"
+   ]
+  },
+  {
+   "id": "closed-form",
+   "label": "Lemma 8.3",
+   "status": "proved (exact symbolic induction)",
+   "statement": "Closed form of S_i = Pi(t_i) p_i for 0 <= i <= N-2, for every N, wherever B(t) != 0 for 1 <= t <= N.",
+   "evidence": [
+    "thg3-verify/kzhao/allN/induct.py"
+   ]
+  },
+  {
+   "id": "simple-step",
+   "label": "Corollary 9.1",
+   "status": "proved",
+   "statement": "With h_N = 2 - ln(2N+1)/N, ||grad f(x_N)|| <= L R / (2N+1-ln(2N+1)); h_N <= hbar_N.",
+   "evidence": [
+    "manuscript.pdf Section 9"
+   ]
+  },
+  {
+   "id": "optimal-step",
+   "label": "Section 9",
+   "status": "known (Chikhi 2026)",
+   "statement": "hbar_N is the unique optimal constant step for this criterion, with optimal value 1/(1+N hbar_N).",
+   "evidence": [
+    "arXiv:2609.13765"
+   ]
+  }
+ ],
+ "notCovered": [
+  "strongly convex case mu > 0",
+  "other criteria, methods and stepsize schedules",
+  "inexact or stochastic gradients"
+ ],
+ "humanReview": "none",
+ "formalVerification": "none"
+}

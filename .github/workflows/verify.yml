@@ -1,0 +1,36 @@
+name: verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.10.4"
+      - name: Digests of every shipped file
+        run: sha256sum -c SHA256SUMS
+      - name: Verification bundle, quick mode (all of the proof for N >= 73, cross-checks and controls)
+        run: |
+          set -euo pipefail
+          test -z "${PYTHONOPTIMIZE:-}"
+          cd thg3-verify
+          ./verify.sh quick
+      - name: Keep the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify-logs
+          path: thg3-verify/logs/
+          if-no-files-found: ignore
